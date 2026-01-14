@@ -1,0 +1,16 @@
+{
+  "appTitle": "Smart Home Panel",
+  "search": {
+    "placeholder": "Искать в {engine}",
+    "button": "Поиск"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "searchEngines": "Поисковые системы",
+    "add": "Добавить",
+    "name": "Название",
+    "queryUrl": "URL поиска (используй {query})",
+    "homeUrl": "Домашняя страница"
+  }
+}

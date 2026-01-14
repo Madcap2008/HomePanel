@@ -1,0 +1,16 @@
+{
+  "appTitle": "Smart Home Panel",
+  "search": {
+    "placeholder": "Search in {engine}",
+    "button": "Search"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "searchEngines": "Search engines",
+    "add": "Add",
+    "name": "Name",
+    "queryUrl": "Search URL (use {query})",
+    "homeUrl": "Home page"
+  }
+}

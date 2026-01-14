@@ -1,0 +1,554 @@
+/* =========================
+   BASE RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0 50px;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(30, 41, 59, 0.9);
+  border-radius: 999px;
+  padding: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+
+.search-engine-select {
+  background: transparent;
+  color: #e5e7eb;
+  border: none;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.search-engine-select option {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.input-with-voice {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e5e7eb;
+  font-size: 16px;
+  padding: 10px 12px;
+  width: 360px;
+}
+
+.voice-btn,
+.search-button {
+  background: transparent;
+  border: none;
+  color: #e5e7eb;
+  font-size: 16px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 999px;
+}
+
+.voice-btn:hover,
+.search-button:hover {
+  background: rgba(255,255,255,.08);
+}
+
+/* =========================
+   GOOGLE MINI LINKS
+========================= */
+
+.google-mini-links {
+  margin-top: 12px;
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* =========================
+   TEXT BLOCKS
+========================= */
+
+.text-block {
+  background: #f8fafc;
+  color: #020617;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.15);
+}
+
+.text-block strong {
+  font-size: 15px;
+  color: #020617;
+}
+
+.text-block a {
+  color: #2563eb;
+}
+
+.text-block a:hover {
+  text-decoration: underline;
+}
+
+/* hover controls */
+
+.block-icon,
+.link-icons span {
+  opacity: 0;
+  transition: opacity .15s ease;
+  cursor: pointer;
+}
+
+.text-block:hover .block-icon {
+  opacity: .6;
+}
+
+.block-icon:hover,
+.link-icons span:hover {
+  opacity: 1;
+}
+
+.link-row:hover .link-icons span {
+  opacity: .6;
+}
+
+/* add buttons */
+
+.add-link {
+  font-size: 13px;
+  opacity: .6;
+}
+
+.add-link:hover {
+  opacity: 1;
+}
+
+/* =========================
+   SETTINGS MODAL
+========================= */
+
+.settings-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2,6,23,.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.settings-modal {
+  background: #020617;
+  color: #e5e7eb;
+  width: 760px;
+  min-height: 420px;
+  border-radius: 16px;
+  display: flex;
+  box-shadow: 0 30px 80px rgba(0,0,0,.6);
+}
+
+.settings-menu {
+  width: 220px;
+  border-right: 1px solid rgba(255,255,255,.06);
+  padding: 20px;
+}
+
+.settings-menu-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.settings-menu-item:hover {
+  background: rgba(255,255,255,.06);
+}
+
+.settings-menu-item.active {
+  background: rgba(255,255,255,.12);
+}
+
+.settings-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.settings-content h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  font-size: 18px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+input, select, button {
+  font-family: inherit;
+}
+
+input[type="text"],
+input[type="url"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 10px;
+  margin-top: 6px;
+}
+
+label {
+  font-size: 13px;
+  opacity: .8;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* danger buttons */
+
+button.danger {
+  background: #991b1b;
+}
+
+button.danger:hover {
+  background: #7f1d1d;
+}
+
+
+.settings-footer {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+
+
+
+.settings-content {
+  color: #e5e7eb;
+}
+
+.settings-content h3,
+.settings-content label {
+  color: #f1f5f9;
+}
+
+.settings-content p {
+  color: #cbd5f5;
+}
+
+
+
+
+
+
+.settings-content input[type="text"],
+.settings-content input[type="url"] {
+  width: 100%;
+  max-width: 100%;
+}
+
+
+
+
+.settings-modal {
+  max-height: 80vh;
+  position: relative;
+}
+
+.settings-content {
+  overflow-y: auto;
+}
+
+
+
+
+
+
+/* ================================
+   VISUAL LINKS SECTION
+================================ */
+
+.visual-links {
+  margin: 24px auto;
+  max-width: 1200px;
+  padding: 0 16px;
+}
+
+/* ===== Tabs ===== */
+
+.visual-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.visual-tab {
+  padding: 8px 14px;
+  background: #f2f2f2;
+  border-radius: 10px 10px 0 0;
+  cursor: pointer;
+  font-size: 14px;
+  position: relative;
+  user-select: none;
+  color:#020617;
+}
+
+.visual-tab.active {
+  background: #ffffff;
+  border: 1px solid #342323;
+  border-bottom: none;
+}
+
+.visual-tab:hover {
+  background: #eaeaea;
+}
+
+.visual-tab .tab-controls {
+  display: none;
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  gap: 4px;
+}
+
+.visual-tab:hover .tab-controls {
+  display: flex;
+}
+
+.visual-tab .tab-controls span {
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* ===== Tiles ===== */
+
+.visual-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.visual-tile {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.visual-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.visual-tile img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.visual-tile-title {
+  padding: 8px 10px;
+  font-size: 13px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===== Add Tile ===== */
+
+.visual-tile.add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #bbb;
+  color: #39001b;
+  font-size: 24px;
+  background: transparent;
+}
+
+/* ================================
+   SIMPLE POPUP
+================================ */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  z-index: 2000;
+}
+
+.popup {
+  background: #fff;
+  border-radius: 14px;
+  width: 420px;
+  max-width: calc(100% - 32px);
+  margin: 80px auto;
+  padding: 20px;
+}
+
+
+.visual-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  user-select: none;
+}
+
+.visual-tab {
+  padding: 6px 14px;
+  background: #eee;
+  border-radius: 10px;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.visual-tab.active {
+  background: #222;
+  color: #fff;
+}
+
+.visual-tab.add {
+  background: transparent;
+  border: 2px dashed #aaa;
+}
+
+.visual-tab:active {
+  cursor: grabbing;
+}
+
+.tab-edit {
+  opacity: 0;
+  font-size: 12px;
+}
+
+.visual-tab:hover .tab-edit {
+  opacity: 1;
+}
+
+
+
+.visual-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.visual-tile {
+  background: #1e1e1e;
+  border-radius: 14px;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.visual-tile img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.visual-tile-title {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.visual-tile.add {
+  border: 2px dashed #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  background: transparent;
+}
+
+
+
+
+.visual-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.visual-tab {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: #f2f2f2;
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+}
+
+.visual-tab.active {
+  background: #222;
+  color: #fff;
+}
+
+.visual-tab.add-tab {
+  background: transparent;
+  border: 1px dashed #bbb;
+  color: #666;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.visual-tab.add-tab:hover {
+  background: #eaeaea;
+}
